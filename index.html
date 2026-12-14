@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crivo: ferramentas do QA</title>
+  <meta name="description" content="Crivo reúne clientes, atividades, casos de teste e sessões de execução do time de QA num app desktop só, com atualização automática.">
+  <meta property="og:title" content="Crivo: ferramentas do QA">
+  <meta property="og:description" content="Clientes, atividades, casos de teste e sessões de execução do time de QA num app só.">
+  <meta property="og:image" content="img/telas/sessao.png">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="img/crivo.png">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="conteudo">
+    <a class="marca" href="./"><img src="img/crivo.png" alt="">Crivo</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#recursos">Recursos</a>
+      <a href="#telas">Telas</a>
+      <a href="#atualizacao">Atualização</a>
+      <a href="novidades.html">Novidades</a>
+    </nav>
+    <a class="botao primario" href="#download">Baixar</a>
+  </div>
+</header>
+
+<main>
+  <section class="abertura">
+    <div class="conteudo">
+      <div class="selo">Ferramentas do QA</div>
+      <h1>Todo o trabalho de QA do time <span>num lugar só</span></h1>
+      <p class="lead">Clientes, atividades, casos de teste e sessões de execução com evidências e PDF.
+        Cada pessoa usa o Crivo no próprio computador, todos no mesmo banco.</p>
+      <div class="acoes">
+        <a class="botao primario" href="#download">
+          <svg class="icone"><use href="img/icones.svg#i-download"/></svg>
+          Baixar o Crivo
+        </a>
+        <a class="botao contorno" href="#telas">Ver as telas</a>
+      </div>
+      <p class="versao-atual" data-versao-atual></p>
+
+      <div class="vitrine surge">
+        <div class="janela">
+          <img src="img/telas/sessao-escuro.png" width="1586" height="993"
+               alt="Sessão de teste em andamento no Crivo, com o relógio, os passos e o resultado de cada passo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="recursos">
+    <div class="conteudo">
+      <div class="numeros surge">
+        <div><strong>1 app</strong><span>para clientes, atividades, casos e execuções</span></div>
+        <div><strong>App e Web</strong><span>resultado de cada passo por plataforma</span></div>
+        <div><strong>2 PDFs</strong><span>completo e resumido, ao encerrar a sessão</span></div>
+        <div><strong>Sem Java</strong><span>para instalar: ele já vem junto</span></div>
+      </div>
+
+      <div class="titulo-secao surge" style="margin-top:96px">
+        <div class="selo">Recursos</div>
+        <h2>Feito para o dia a dia de quem testa</h2>
+        <p>O Crivo organiza o que antes ficava espalhado em planilhas, anotações e pastas de prints.</p>
+      </div>
+
+      <div class="grade">
+        <article class="cartao surge">
+          <div class="ic"><svg class="icone"><use href="img/icones.svg#i-clientes"/></svg></div>
+          <h3>Clientes e bases</h3>
+          <p>Tier, ERP, ramo, banco de dados, tipo de backup, usuários, tablespaces e quem cuida da restauração.</p>
+        </article>
+        <article class="cartao surge">
+          <div class="ic"><svg class="icone"><use href="img/icones.svg#i-atividades"/></svg></div>
+          <h3>Atividades</h3>
+          <p>Por cliente, time, versão e responsável. Os dados podem vir direto do Jira, com a situação no Squash.</p>
+        </article>
+        <article class="cartao surge">
+          <div class="ic"><svg class="icone"><use href="img/icones.svg#i-casos-teste"/></svg></div>
+          <h3>Biblioteca de casos</h3>
+          <p>Pastas, passos, pré-requisitos, tags de funcionalidade e versão, plataforma (App, Web ou as duas) e histórico.</p>
+        </article>
+        <article class="cartao surge">
+          <div class="ic"><svg class="icone"><use href="img/icones.svg#i-execucoes"/></svg></div>
+          <h3>Sessões de teste</h3>
+          <p>Relógio com pausa, resultado de cada passo, atalhos de teclado e numeração única (SES-1, SES-2...).</p>
+        </article>
+        <article class="cartao surge">
+          <div class="ic"><svg class="icone"><use href="img/icones.svg#i-camera"/></svg></div>
+          <h3>Evidências e bugs</h3>
+          <p>Capture uma área da tela, cole um print ou anexe arquivos. O bug já sai com passos, atual e esperado.</p>
+        </article>
+        <article class="cartao surge">
+          <div class="ic"><svg class="icone"><use href="img/icones.svg#i-pdf"/></svg></div>
+          <h3>Relatório em PDF</h3>
+          <p>Ao encerrar, gera o PDF completo e o resumido. Com o Jira ativo, o resumo vai anexado na atividade.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao cinza" id="telas">
+    <div class="conteudo">
+      <div class="titulo-secao centro surge">
+        <div class="selo">Telas</div>
+        <h2>Conheça o Crivo por dentro</h2>
+        <p>Telas reais do app, com dados de exemplo. Tema claro e escuro, do jeito que você preferir.</p>
+      </div>
+
+      <div class="tela surge">
+        <div class="texto">
+          <div class="selo">Execuções</div>
+          <h3 style="font-size:1.6rem">Uma sessão de teste do começo ao fim</h3>
+          <p>Escolha o tipo do teste, a atividade, a versão, a base e os casos. O Crivo guarda uma cópia dos casos
+            de quando a sessão começou e acompanha o tempo de verdade.</p>
+          <ul class="lista">
+            <li><svg class="icone"><use href="img/icones.svg#i-check"/></svg>Passou, Falhou, Bloqueado ou Não executado, por plataforma</li>
+            <li><svg class="icone"><use href="img/icones.svg#i-check"/></svg>Alt+1 a Alt+4 marcam o passo; Ctrl+Shift+E captura a tela</li>
+            <li><svg class="icone"><use href="img/icones.svg#i-check"/></svg>Bugs registrados já com os passos para reproduzir</li>
+          </ul>
+        </div>
+        <div class="imagem-tela">
+          <div class="alternar-tema" role="group" aria-label="Tema do print">
+            <button type="button" data-tema="claro" aria-pressed="false">Claro</button>
+            <button type="button" data-tema="escuro" aria-pressed="true">Escuro</button>
+          </div>
+          <div class="moldura">
+            <img src="img/telas/sessao-escuro.png" data-claro="img/telas/sessao.png" data-escuro="img/telas/sessao-escuro.png"
+                 width="1586" height="993" loading="lazy" alt="Tela da sessão de teste em andamento">
+          </div>
+        </div>
+      </div>
+
+      <div class="tela invertida surge">
+        <div class="texto">
+          <div class="selo">Casos de teste</div>
+          <h3 style="font-size:1.6rem">Uma biblioteca de casos bem organizada</h3>
+          <p>Árvore de pastas com busca, copiar e colar, mover pastas inteiras e criar vários casos seguidos.
+            Cada caso tem informações, pré-requisito, passos, requisitos e histórico.</p>
+          <ul class="lista">
+            <li><svg class="icone"><use href="img/icones.svg#i-check"/></svg>Tags de funcionalidade e versão, que entram na busca</li>
+            <li><svg class="icone"><use href="img/icones.svg#i-check"/></svg>Situação, importância, natureza e tipo de execução</li>
+            <li><svg class="icone"><use href="img/icones.svg#i-check"/></svg>Atividades cobertas por cada caso</li>
+          </ul>
+        </div>
+        <div class="imagem-tela">
+          <div class="alternar-tema" role="group" aria-label="Tema do print">
+            <button type="button" data-tema="claro" aria-pressed="true">Claro</button>
+            <button type="button" data-tema="escuro" aria-pressed="false">Escuro</button>
+          </div>
+          <div class="moldura">
+            <img src="img/telas/casos-teste.png" data-claro="img/telas/casos-teste.png" data-escuro="img/telas/casos-teste-escuro.png"
+                 width="1586" height="993" loading="lazy" alt="Biblioteca de casos de teste com os passos de um caso">
+          </div>
+        </div>
+      </div>
+
+      <div class="tela surge">
+        <div class="texto">
+          <div class="selo">Atividades</div>
+          <h3 style="font-size:1.6rem">Cada atividade com seus testes à vista</h3>
+          <p>Veja quantos casos cobrem a atividade, como está a execução e a situação no Jira.
+            A sessão começa direto pela atividade, já com os casos dela.</p>
+          <ul class="lista">
+            <li><svg class="icone"><use href="img/icones.svg#i-check"/></svg>Busca de dados no Jira: título, cliente e versão sugerida</li>
+            <li><svg class="icone"><use href="img/icones.svg#i-check"/></svg>Selo da sessão em andamento na lista e na atividade</li>
+            <li><svg class="icone"><use href="img/icones.svg#i-check"/></svg>Filtros por responsável, situação e cadastro no Squash</li>
+          </ul>
+        </div>
+        <div class="imagem-tela">
+          <div class="alternar-tema" role="group" aria-label="Tema do print">
+            <button type="button" data-tema="claro" aria-pressed="true">Claro</button>
+            <button type="button" data-tema="escuro" aria-pressed="false">Escuro</button>
+          </div>
+          <div class="moldura">
+            <img src="img/telas/atividades.png" data-claro="img/telas/atividades.png" data-escuro="img/telas/atividades-escuro.png"
+                 width="1586" height="993" loading="lazy" alt="Tela de atividades com os detalhes de uma atividade">
+          </div>
+        </div>
+      </div>
+
+      <div class="tela invertida surge">
+        <div class="texto">
+          <div class="selo">Clientes</div>
+          <h3 style="font-size:1.6rem">Os dados de restauração de cada cliente</h3>
+          <p>Tudo o que se precisa para restaurar a base de um cliente: banco, tipo de backup, usuários,
+            tablespaces, responsável e anotações.</p>
+          <ul class="lista">
+            <li><svg class="icone"><use href="img/icones.svg#i-check"/></svg>Oracle, PostgreSQL ou SQL Server</li>
+            <li><svg class="icone"><use href="img/icones.svg#i-check"/></svg>Cadastros nunca são excluídos, só inativados</li>
+          </ul>
+        </div>
+        <div class="imagem-tela">
+          <div class="moldura">
+            <img src="img/telas/clientes.png" width="1586" height="993" loading="lazy" alt="Tela de clientes com a ficha de um cliente">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao atualizacao" id="atualizacao">
+    <div class="conteudo">
+      <div class="titulo-secao surge">
+        <div class="selo">Atualização automática</div>
+        <h2>Versão nova chega sozinha</h2>
+        <p>Ninguém precisa procurar zip no chat nem perguntar qual é a versão certa. Quando sai uma versão nova,
+          o Crivo avisa e se atualiza com um clique.</p>
+      </div>
+      <div class="passos">
+        <div class="passo surge">
+          <div class="num">1</div>
+          <h3>A versão é publicada</h3>
+          <p>O pacote novo e a lista de novidades ficam disponíveis nesta página.</p>
+        </div>
+        <div class="passo surge">
+          <div class="num">2</div>
+          <h3>O Crivo avisa</h3>
+          <p>Ao abrir, o app confere se há versão nova e mostra o que mudou.</p>
+        </div>
+        <div class="passo surge">
+          <div class="num">3</div>
+          <h3>Atualiza com um clique</h3>
+          <p>O app baixa o pacote, confere se ele está íntegro, instala e abre de novo já na versão nova.</p>
+        </div>
+      </div>
+      <div class="aviso-app surge">
+        <svg class="icone"><use href="img/icones.svg#i-escudo"/></svg>
+        <div>
+          <strong>Pacote conferido antes de instalar</strong>
+          <span>Cada versão publica a impressão digital (SHA-256) do pacote. Arquivo incompleto ou alterado é descartado.</span>
+        </div>
+        <a class="botao secundario" href="novidades.html">Ver novidades</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="download">
+    <div class="conteudo">
+      <div class="titulo-secao surge">
+        <div class="selo">Download</div>
+        <h2>Instale o Crivo</h2>
+        <p>Basta baixar, extrair e abrir. O Java já vem junto com o app.</p>
+      </div>
+      <div class="download">
+        <div class="caixa destaque surge">
+          <h3 style="font-size:1.4rem" data-download-titulo>Crivo para Windows</h3>
+          <p class="meta" data-download-meta>Carregando a versão atual...</p>
+          <a class="botao primario" href="#" data-download-link aria-disabled="true">
+            <svg class="icone"><use href="img/icones.svg#i-download"/></svg>
+            <span data-download-texto>Baixar</span>
+          </a>
+          <div class="hash" data-download-hash hidden></div>
+          <ul class="requisitos">
+            <li>Windows 10 ou 11</li>
+            <li>Acesso ao banco PostgreSQL do time</li>
+            <li>Login cadastrado por quem administra o Crivo</li>
+          </ul>
+        </div>
+        <div class="caixa surge">
+          <h3 style="font-size:1.4rem">Primeiro acesso</h3>
+          <ol>
+            <li><strong>Extraia o zip</strong> numa pasta sua, por exemplo em Documentos.</li>
+            <li><strong>Abra o Crivo.exe.</strong> Se o Windows mostrar um aviso de proteção, clique em
+              "Mais informações" e depois em "Executar assim mesmo".</li>
+            <li><strong>Informe a conexão com o banco</strong> (servidor, porta, banco, usuário e senha) que o time passar.</li>
+            <li><strong>Entre com o seu login.</strong> Pronto: dali em diante, as versões novas chegam sozinhas.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="conteudo">
+    <a class="marca" href="./"><img src="img/crivo.png" alt="" width="24" height="24">Crivo</a>
+    <span>Ferramentas de apoio do time de QA · <a href="novidades.html">Novidades</a> · <a href="versao.json">versao.json</a></span>
+  </div>
+</footer>
+
+<div class="ampliar" data-ampliar><img alt=""></div>
+<script src="js/site.js"></script>
+</body>
+</html>
