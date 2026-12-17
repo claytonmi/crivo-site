@@ -4,6 +4,9 @@ Site de apresentação do **Crivo** (ferramentas do QA) e porta de atualização
 O código do Crivo fica num repositório privado; aqui só ficam o site, o `versao.json` e, nas
 **Releases**, o zip de cada versão.
 
+No ar em: **https://larissafaustino.github.io/crivo-site/** (o Crivo lê
+`https://larissafaustino.github.io/crivo-site/versao.json`).
+
 ## O que tem aqui
 
 | Arquivo | Para que serve |
