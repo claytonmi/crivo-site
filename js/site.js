@@ -32,7 +32,8 @@
   var linhaVersao = document.querySelector("[data-versao-atual]");
   if (temDownload || linhaVersao) {
     lerJson("versao.json").then(function (v) {
-      var publicado = !!v.url;
+      // só endereço https vira link (nunca "javascript:" ou outro esquema vindo do arquivo)
+      var publicado = typeof v.url === "string" && /^https:\/\//.test(v.url);
       if (linhaVersao) {
         linhaVersao.innerHTML = "";
         linhaVersao.append("Versão atual: ");
